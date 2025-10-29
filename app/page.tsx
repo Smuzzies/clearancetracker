@@ -685,7 +685,7 @@ export default function Home() {
             </div>
             <div className="mt-2 sm:mt-0 text-right">
               <p>Compliance: ISO 9001 | ISO 21001</p>
-              <p className="text-xs mt-1">Your IP Address is: {userIp}</p>
+              <p className="text-xs mt-1 text-orange-500">Your IP Address is: {userIp}</p>
             </div>
           </div>
         </div>
